@@ -1,0 +1,12 @@
+{
+  "name": "rojoverde",
+  "version": "1.0.0",
+  "description": "Práctica 4: Del rojo al verde",
+  "main": "precio.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
